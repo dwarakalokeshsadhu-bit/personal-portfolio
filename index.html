@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sadhu Dwaraka Lokesh | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Sadhu Dwaraka Lokesh, aspiring software engineer and MERN stack developer."
+    />
+    <meta name="author" content="Sadhu Dwaraka Lokesh" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Go to home">LOKESH</a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-button menu-button" id="menuToggle" type="button" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-grid" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Hi I am</p>
+          <h1>Sadhu Dwaraka Lokesh</h1>
+          <h2 class="hero-title">Full Stack Developer</h2>
+          <p class="hero-lede">
+            Aspiring software engineer building real-time, full-stack web applications with
+            React, Node.js, Express, MongoDB, REST APIs, JWT authentication, and Socket.IO.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="mailto:dwarakalokeshsadhu@gmail.com">Contact Me</a>
+          </div>
+          <div class="social-row" aria-label="Profile links">
+            <a href="https://www.linkedin.com/in/sadhu-dwaraka-lokesh-286627323" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/dwarakalokeshsadhu-bit" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="mailto:dwarakalokeshsadhu@gmail.com">Email</a>
+          </div>
+          <div class="motion-marquee" aria-hidden="true">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>Socket.IO</span>
+            <span>REST APIs</span>
+            <span>Java DSA</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Developer profile summary">
+          <div class="portrait-stage">
+            <div class="portrait-ring"></div>
+            <div class="portrait-card">
+              <span>SDL</span>
+            </div>
+            <p class="floating-text one">Backend APIs</p>
+            <p class="floating-text two">Real-time chat</p>
+            <p class="floating-text three">Clean UI</p>
+          </div>
+          <div class="terminal-window">
+            <div class="window-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="terminal-body">
+              <p><span>const</span> developer = {</p>
+              <p class="indent">name: "Sadhu Dwaraka Lokesh",</p>
+              <p class="indent">focus: ["Backend", "MERN", "Real-time systems"],</p>
+              <p class="indent">cgpa: 8.53,</p>
+              <p class="indent">seeking: "Software Engineering Internship"</p>
+              <p>};</p>
+            </div>
+          </div>
+          <div class="mini-videos" aria-label="Animated project previews">
+            <div class="video-tile">
+              <span>Chat App</span>
+              <div class="video-lines"><i></i><i></i><i></i></div>
+            </div>
+            <div class="video-tile">
+              <span>URL Analytics</span>
+              <div class="video-bars"><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="metric-strip">
+            <div><strong>2</strong><span>Deployed Apps</span></div>
+            <div><strong>8.53</strong><span>CGPA</span></div>
+            <div><strong>2028</strong><span>B.Tech</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about band" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Profile</p>
+          <h2>Backend-minded full-stack builder</h2>
+        </div>
+        <div class="about-layout">
+          <p class="about-text reveal">
+            I am a B.Tech Information Technology student at Anurag University with strong
+            foundations in Java, JavaScript, data structures, OOP, DBMS, and operating systems.
+            I enjoy turning product ideas into working web apps, especially where backend logic,
+            APIs, authentication, and live communication come together.
+          </p>
+          <div class="focus-list reveal">
+            <div>
+              <span>01</span>
+              <strong>Real-time communication</strong>
+              <p>Socket.IO events, online status, group chat, and live message updates.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <strong>Secure backend APIs</strong>
+              <p>REST endpoints, JWT authentication, Google OAuth, and clean API contracts.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <strong>Problem solving</strong>
+              <p>Active DSA practice across LeetCode, GeeksForGeeks, and HackerRank.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills band" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Technical Skills</p>
+          <h2>Tools I use to build</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card reveal">
+            <h3>Languages</h3>
+            <p>Java, JavaScript, C</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Frontend</h3>
+            <p>React.js, HTML, CSS, Tailwind CSS</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Backend</h3>
+            <p>Node.js, Express.js, REST APIs, JWT Authentication, Socket.IO</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Database</h3>
+            <p>MongoDB, SQL</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code, Postman, Vercel</p>
+          </article>
+          <article class="skill-card reveal">
+            <h3>Core CS</h3>
+            <p>Data Structures and Algorithms, OOP, DBMS, Operating Systems</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects band" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">What I've Built</p>
+          <h2>Featured Projects</h2>
+          <p class="section-copy">
+            Real-world applications built from the resume links, shown as live page previews with
+            quick navigation to each deployment and repository.
+          </p>
+        </div>
+        <div class="project-jump reveal" aria-label="Project shortcuts">
+          <a href="#chat-app">Real-Time Chat</a>
+          <a href="#url-shortener">URL Shortener</a>
+        </div>
+        <div class="project-list">
+          <article class="project-card featured reveal" id="chat-app">
+            <div class="project-preview page-preview chat-page-preview">
+              <div class="browser-bar" aria-hidden="true">
+                <span></span><span></span><span></span>
+                <p>real-time-chat-app-git-master-vibe11.vercel.app</p>
+              </div>
+              <div class="preview-screen">
+                <aside>
+                  <strong>Chats</strong>
+                  <span class="active-chat">Project Team</span>
+                  <span>College Friends</span>
+                  <span>Hackathon</span>
+                </aside>
+                <section>
+                  <div class="preview-topbar">
+                    <strong>Project Team</strong>
+                    <small>Online</small>
+                  </div>
+                  <p class="bubble left">Backend API is ready for testing.</p>
+                  <p class="bubble right">Socket events are syncing now.</p>
+                  <p class="bubble left">Google OAuth flow looks good.</p>
+                  <div class="message-input">Type a message...</div>
+                </section>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-role">Featured / Backend Developer</p>
+              <h3>Real-Time Chat Application</h3>
+              <p>
+                Built backend workflows for live messaging, group chat, message reactions, file
+                sharing, user presence, JWT authentication, Google OAuth, and Socket.IO event sync.
+              </p>
+              <div class="feature-grid">
+                <span>Group Chat</span>
+                <span>Live Presence</span>
+                <span>JWT Auth</span>
+                <span>Google OAuth</span>
+                <span>File Sharing</span>
+                <span>Socket Events</span>
+              </div>
+              <div class="tag-row">
+                <span>MongoDB</span><span>Express</span><span>React</span><span>Node</span><span>Socket.IO</span>
+              </div>
+              <div class="project-links">
+                <a class="demo-link" href="https://real-time-chat-app-git-master-vibe11.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+                <a class="source-link" href="https://github.com/dwarakalokeshsadhu-bit/Real-Time-chat_App" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card featured reveal" id="url-shortener">
+            <div class="project-preview page-preview url-page-preview">
+              <div class="browser-bar" aria-hidden="true">
+                <span></span><span></span><span></span>
+                <p>url-shortener-app-rust.vercel.app</p>
+              </div>
+              <div class="preview-screen">
+                <section class="url-hero">
+                  <strong>Shorten smarter links</strong>
+                  <p>Generate, manage, and track URLs from one clean dashboard.</p>
+                  <div class="url-input">https://portfolio-project.example/long-link</div>
+                </section>
+                <section class="analytics-panel">
+                  <div><strong>1.2K</strong><span>Total Clicks</span></div>
+                  <div><strong>84</strong><span>Short URLs</span></div>
+                  <div><strong>36</strong><span>QR Codes</span></div>
+                </section>
+                <div class="chart-bars"><span></span><span></span><span></span><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-content">
+              <p class="project-role">Full Stack Developer</p>
+              <h3>URL Shortener with Analytics</h3>
+              <p>
+                Developed a full-stack URL shortener with authentication, short URL generation,
+                redirection, QR codes, click tracking, and a dashboard for link management.
+              </p>
+              <div class="feature-grid">
+                <span>Short Links</span>
+                <span>QR Codes</span>
+                <span>Click Tracking</span>
+                <span>Dashboard</span>
+                <span>Auth Flow</span>
+                <span>Redirect Logic</span>
+              </div>
+              <div class="tag-row">
+                <span>MongoDB</span><span>Express</span><span>React</span><span>Node</span><span>Analytics</span>
+              </div>
+              <div class="project-links">
+                <a class="demo-link" href="https://url-shortener-app-rust.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+                <a class="source-link" href="https://github.com/dwarakalokeshsadhu-bit/URL-Shortener-App" target="_blank" rel="noreferrer">Source</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="education band" id="education">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Education</p>
+          <h2>Academic path</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span>2024 - 2028</span>
+            <h3>B.Tech in Information Technology</h3>
+            <p>Anurag University, Hyderabad</p>
+            <strong>CGPA: 8.53 / 10</strong>
+          </article>
+          <article class="timeline-item reveal">
+            <span>2022 - 2024</span>
+            <h3>Intermediate - MPC</h3>
+            <p>Chinmaya Junior College, Hyderabad</p>
+            <strong>Marks: 971 / 1000</strong>
+          </article>
+          <article class="timeline-item reveal">
+            <span>School</span>
+            <h3>Secondary School</h3>
+            <p>KPR Gowtham School</p>
+            <strong>CGPA: 9.2 / 10</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="credentials band" id="events">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Hackathon & Events</p>
+          <h2>Beyond coursework</h2>
+          <p class="section-copy">
+            Community participation, competitive building, and technical learning activities that
+            support the projects above.
+          </p>
+        </div>
+        <div class="credential-grid">
+          <article class="credential-card reveal">
+            <span class="card-kicker">Hackathon</span>
+            <h3>AgentX Salesforce Hackathon</h3>
+            <p>Active participation in AgentX, a 24-hour innovation hackathon conducted with Salesforce on January 2-3, 2026.</p>
+          </article>
+          <article class="credential-card reveal">
+            <span class="card-kicker">Hackathon</span>
+            <h3>Data Dynamo 2.0</h3>
+            <p>Certificate of participation for enthusiastic participation in the 24-hour Data Dynamo 2.0 Hackathon by the Department of Data Science.</p>
+          </article>
+          <article class="credential-card reveal">
+            <span class="card-kicker">Coding Event</span>
+            <h3>CodeSprint 2025</h3>
+            <p>Participated in CodeSprint 2025 organized by the Department of Artificial Intelligence with CodingCubs X GeeksforGeeks.</p>
+          </article>
+        </div>
+        <div class="certificate-gallery">
+          <article class="certificate-card reveal">
+            <img src="assets/agentx-certificate.png" alt="AgentX Salesforce Hackathon participation certificate" />
+            <div>
+              <span class="card-kicker">Anurag University / Salesforce</span>
+              <h3>AgentX Innovation Hackathon</h3>
+              <p>24-hour innovation hackathon, January 2-3, 2026, Department of Information Technology.</p>
+            </div>
+          </article>
+          <article class="certificate-card reveal">
+            <img src="assets/data-dynamo-certificate.png" alt="Data Dynamo 2.0 Hackathon participation certificate" />
+            <div>
+              <span class="card-kicker">Department of Data Science</span>
+              <h3>Data Dynamo 2.0 Hackathon</h3>
+              <p>Certificate of participation for enthusiastic participation in the 24-hour hackathon.</p>
+            </div>
+          </article>
+          <article class="certificate-card reveal">
+            <img src="assets/codesprint-certificate.png" alt="CodeSprint 2025 participation certificate" />
+            <div>
+              <span class="card-kicker">CodingCubs X GeeksforGeeks</span>
+              <h3>CodeSprint 2025</h3>
+              <p>Participation certificate from the Department of Artificial Intelligence, held on September 12, 2025.</p>
+            </div>
+          </article>
+        </div>
+        <div class="certification-showcase">
+          <article class="certification-card reveal">
+            <span class="card-kicker">MathWorks</span>
+            <h3>Object-Oriented Programming Onramp</h3>
+            <p>Course completion certificate for successfully completing 100% of the self-paced training course.</p>
+            <div class="cert-meta">
+              <span>Issued: February 8, 2026</span>
+              <span>Focus: OOP fundamentals</span>
+            </div>
+            <a href="assets/certificates/mathworks-object-oriented-programming-onramp.pdf" target="_blank" rel="noreferrer">View Certificate</a>
+          </article>
+          <article class="certification-card reveal">
+            <span class="card-kicker">MathWorks</span>
+            <h3>MATLAB Onramp</h3>
+            <p>Course completion certificate for successfully completing 100% of the self-paced MATLAB training course.</p>
+            <div class="cert-meta">
+              <span>Issued: February 10, 2026</span>
+              <span>Focus: MATLAB basics</span>
+            </div>
+            <a href="assets/certificates/mathworks-matlab-onramp.pdf" target="_blank" rel="noreferrer">View Certificate</a>
+          </article>
+          <article class="certification-card reveal">
+            <span class="card-kicker">Cisco Networking Academy</span>
+            <h3>Operating Systems Basics</h3>
+            <p>Certificate awarded for successfully completing Operating Systems Basics through the Cisco Networking Academy program.</p>
+            <div class="cert-meta">
+              <span>Issued: March 30, 2026</span>
+              <span>Cert ID: c25add90-61c0-4f3f-a1e6-68d94d4b501a</span>
+            </div>
+            <a href="assets/certificates/cisco-operating-systems-basics.pdf" target="_blank" rel="noreferrer">View Certificate</a>
+          </article>
+          <article class="certification-card reveal">
+            <span class="card-kicker">HackerRank</span>
+            <h3>Problem Solving Intermediate</h3>
+            <p>Credential for intermediate problem-solving ability, supporting data structures and algorithms practice.</p>
+            <div class="cert-meta">
+              <span>Issued: March 25, 2026</span>
+              <span>Focus: DSA problem solving</span>
+            </div>
+            <a href="assets/certificates/hackerrank-problem-solving-intermediate.pdf" target="_blank" rel="noreferrer">View Certificate</a>
+          </article>
+          <article class="certification-card reveal">
+            <span class="card-kicker">NPTEL / IIT Kharagpur</span>
+            <h3>Programming in Java</h3>
+            <p>NPTEL certification in Java programming, strengthening object-oriented programming and core Java concepts.</p>
+            <div class="cert-meta">
+              <span>Issuer: IIT Kharagpur</span>
+              <span>Focus: Java programming</span>
+            </div>
+            <a href="assets/certificates/nptel-programming-in-java.pdf" target="_blank" rel="noreferrer">View Certificate</a>
+          </article>
+          <article class="certification-card reveal compact-cert">
+            <span class="card-kicker">More Certificates</span>
+            <h3>Additional Provided Credentials</h3>
+            <p>These PDFs were provided as certificate documents but do not expose reliable embedded text for extraction.</p>
+            <div class="mini-cert-links">
+              <a href="assets/certificates/additional-certificate-1.pdf" target="_blank" rel="noreferrer">Certificate 1</a>
+              <a href="assets/certificates/additional-certificate-2.pdf" target="_blank" rel="noreferrer">Certificate 2</a>
+              <a href="assets/certificates/additional-certificate-3.pdf" target="_blank" rel="noreferrer">Certificate 3</a>
+              <a href="assets/certificates/additional-certificate-4.pdf" target="_blank" rel="noreferrer">Certificate 4</a>
+            </div>
+          </article>
+        </div>
+        <div class="credential-grid learning-grid">
+          <article class="credential-card reveal">
+            <span class="card-kicker">Certifications</span>
+            <h3>Certifications</h3>
+            <p>Programming in Java - NPTEL, IIT Kharagpur</p>
+            <p>Problem Solving Intermediate - HackerRank</p>
+            <p>Operating Systems Basics - Cisco Networking Academy</p>
+            <p>MATLAB and Object-Oriented Programming Onramp - MathWorks</p>
+          </article>
+          <article class="credential-card reveal">
+            <span class="card-kicker">Practice</span>
+            <h3>Coding Profiles</h3>
+            <p>Actively solving DSA problems on LeetCode, GeeksForGeeks, and HackerRank.</p>
+          </article>
+          <article class="credential-card reveal">
+            <span class="card-kicker">Interests</span>
+            <h3>Technical Interests</h3>
+            <p>Full stack web development, backend API design, real-time systems, DSA, artificial intelligence, and machine learning.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact band" id="contact">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Let's build something useful</h2>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-panel reveal">
+            <a href="mailto:dwarakalokeshsadhu@gmail.com">dwarakalokeshsadhu@gmail.com</a>
+            <a href="tel:+916281887958">+91 62818 87958</a>
+            <a href="https://www.linkedin.com/in/sadhu-dwaraka-lokesh-286627323" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+            <a href="https://github.com/dwarakalokeshsadhu-bit" target="_blank" rel="noreferrer">GitHub Profile</a>
+          </div>
+          <form class="contact-form reveal" action="mailto:dwarakalokeshsadhu@gmail.com" method="post" enctype="text/plain">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+            </label>
+            <button class="button primary" type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home" aria-label="Go to home">LOKESH</a>
+          <p>
+            Aspiring software engineer focused on MERN stack apps, backend APIs, real-time systems,
+            and Java-based problem solving.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Explore</h3>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#events">Events</a>
+        </div>
+        <div class="footer-links">
+          <h3>Projects</h3>
+          <a href="https://real-time-chat-app-git-master-vibe11.vercel.app/" target="_blank" rel="noreferrer">Chat App Demo</a>
+          <a href="https://url-shortener-app-rust.vercel.app/" target="_blank" rel="noreferrer">URL Shortener Demo</a>
+          <a href="https://github.com/dwarakalokeshsadhu-bit" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+        <div class="footer-links">
+          <h3>Contact</h3>
+          <a href="mailto:dwarakalokeshsadhu@gmail.com">dwarakalokeshsadhu@gmail.com</a>
+          <a href="tel:+916281887958">+91 62818 87958</a>
+          <a href="https://www.linkedin.com/in/sadhu-dwaraka-lokesh-286627323" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>(c) 2026 Sadhu Dwaraka Lokesh. Built with HTML, CSS, and JavaScript.</p>
+        <button class="top-button" id="topButton" type="button" aria-label="Back to top">Up</button>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
