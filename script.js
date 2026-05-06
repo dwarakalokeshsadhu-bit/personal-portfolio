@@ -21,8 +21,36 @@ const interactiveSelector = [
 ].join(", ");
 const interactiveCards = [...document.querySelectorAll(interactiveSelector)];
 const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+const titleSelector = ".reveal h1, .reveal h2, .reveal h3, .reveal .eyebrow";
+
+const prepareStaggeredTitles = () => {
+  document.querySelectorAll(titleSelector).forEach((title) => {
+    const text = title.textContent.trim();
+
+    if (!text || title.dataset.staggered === "true") return;
+
+    title.dataset.staggered = "true";
+    title.classList.add("stagger-title");
+    title.setAttribute("aria-label", text);
+    title.textContent = "";
+
+    text.split(/\s+/).forEach((word, index, words) => {
+      const span = document.createElement("span");
+      span.className = "stagger-word";
+      span.style.setProperty("--word-index", index);
+      span.setAttribute("aria-hidden", "true");
+      span.textContent = word;
+      title.appendChild(span);
+
+      if (index < words.length - 1) {
+        title.appendChild(document.createTextNode(" "));
+      }
+    });
+  });
+};
 
 interactiveCards.forEach((card) => card.classList.add("interactive-card"));
+prepareStaggeredTitles();
 
 const updateHeaderState = () => {
   siteHeader?.classList.toggle("scrolled", window.scrollY > 20);
