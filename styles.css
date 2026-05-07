@@ -330,10 +330,17 @@ h3 {
   position: relative;
   display: flex;
   width: min(100%, 540px);
-  gap: 34px;
   margin-top: 32px;
   overflow: hidden;
   mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 34px;
+  animation: marqueeMove 18s linear infinite;
+  will-change: transform;
 }
 
 .motion-marquee span {
@@ -342,7 +349,6 @@ h3 {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.82rem;
   font-weight: 800;
-  animation: marqueeMove 13s linear infinite;
 }
 
 .hero-visual {
@@ -1369,7 +1375,7 @@ h3 {
     transform: translateX(0);
   }
   to {
-    transform: translateX(-520px);
+    transform: translateX(calc(-50% - 17px));
   }
 }
 
@@ -1655,6 +1661,7 @@ body {
 .hero-copy::after {
   content: "";
   position: absolute;
+  z-index: 0;
   right: 32px;
   bottom: 28px;
   width: min(54%, 430px);
@@ -1665,6 +1672,7 @@ body {
     radial-gradient(circle at 70% 30%, rgba(255, 255, 255, 0.18), transparent 18%),
     linear-gradient(135deg, #c7b08a, #453624 42%, #132217 72%);
   opacity: 0.72;
+  pointer-events: none;
 }
 
 .hero-copy > * {
@@ -2213,6 +2221,9 @@ body {
 
 .motion-marquee:hover span {
   color: rgba(255, 255, 255, 0.92);
+}
+
+.motion-marquee:hover .marquee-track {
   animation-play-state: paused;
 }
 
